@@ -1,0 +1,17 @@
+package com.bpi.helloworld.main;
+
+import java.util.Scanner;
+
+public class HelloMain {
+
+	public static void main(String[] args) {
+		String age;
+		Scanner scanner = new Scanner (System.in);
+		System.out.print("Enter your age: ");
+		age = scanner.nextLine();
+		
+		System.out.println("Your age as int: " + Integer.parseInt(age));
+		System.out.println("Your age as double: " + Double.parseDouble(age));
+	}
+
+}

@@ -1,0 +1,34 @@
+package com.bpi.helloworld.main;
+
+import java.util.Scanner;
+
+public class HelloMain {
+
+	public static void main(String[] args) {
+		int age;
+		Scanner scanner = new Scanner (System.in);
+		
+		System.out.print("Enter age: ");
+		age = scanner.nextInt();
+		
+		System.out.println(checkAge(age));
+		//compute(firstNum,secondNum);
+		//System.out.println("Your age as int: " + Integer.parseInt(age));
+		//System.out.println("Your age as double: " + Double.parseDouble(age));
+	}
+	
+	public static void compute(int firstNum, int secondNum) {
+		
+		System.out.println("Sum:"+(firstNum+secondNum));
+		System.out.println("Difference:"+(firstNum-secondNum));
+		System.out.println("Product:"+(firstNum*secondNum));
+	}
+	
+	public static String checkAge(int age) {
+		if(age  < 18) return "Minor";
+		else if (age >= 60) return "Senior";
+		return "Adult";
+	}
+
+	
+}

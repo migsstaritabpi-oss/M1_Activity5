@@ -1,0 +1,29 @@
+package com.bpi.helloworld.main;
+
+import java.util.Scanner;
+
+public class HelloMain {
+
+	public static void main(String[] args) {
+		int firstNum, secondNum;
+		Scanner scanner = new Scanner (System.in);
+		System.out.print("Enter first integer: ");
+		firstNum = scanner.nextInt();
+		
+		System.out.print("Enter second integer: ");
+		secondNum = scanner.nextInt();
+		
+		compute(firstNum,secondNum);
+		//System.out.println("Your age as int: " + Integer.parseInt(age));
+		//System.out.println("Your age as double: " + Double.parseDouble(age));
+	}
+	
+	public static void compute(int firstNum, int secondNum) {
+		
+		System.out.println("Sum:"+(firstNum+secondNum));
+		System.out.println("Difference:"+(firstNum-secondNum));
+		System.out.println("Product:"+(firstNum*secondNum));
+	}
+
+	
+}
